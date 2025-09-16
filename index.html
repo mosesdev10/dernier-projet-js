@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de Photos Accessible</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body onload="initGallery()">
+    <h1>Ma Galerie de Photos Interactive</h1>
+    <p>Utilisez la souris ou la touche <kbd>Tab</kbd> pour explorer la galerie.</p>
+
+    <div class="gallery">
+        <img src="images/Un magnifique paysage montagneux _ Image générée à base d’IA(1).jpeg" alt="Paysage de montagne" onmouseover="highlight(this)" onmouseleave="removeHighlight(this)" onfocus="highlight(this)" onblur="removeHighlight(this)">
+
+        <img src="images/Playa.jpeg" alt="Plage au coucher du soleil" onmouseover="highlight(this)" onmouseleave="removeHighlight(this)" onfocus="highlight(this)" onblur="removeHighlight(this)">
+
+        <img src="images/Une forêt verdoyante_.jpeg" alt="Forêt verdoyante" onmouseover="highlight(this)" onmouseleave="removeHighlight(this)" onfocus="highlight(this)" onblur="removeHighlight(this)">
+
+    </div>
+    <div class="gallery">
+        <img src="images/Les lumières de la ville.jpeg" alt="Ville illuminée la nuit" onmouseover="highlight(this)" onmouseleave="removeHighlight(this)" onfocus="highlight(this)" onblur="removeHighlight(this)">
+
+        <img src="images/YvlyutrQ.jpeg" alt="Fleur en gros plan" onmouseover="highlight(this)" onmouseleave="removeHighlight(this)" onfocus="highlight(this)" onblur="removeHighlight(this)">
+
+        <img src="images/Photo Stock Route de campagne, en France, paysage bucolique _ Adobe Stock.jpeg" alt="Route de campagne" onmouseover="highlight(this)" onmouseleave="removeHighlight(this)" onfocus="highlight(this)" onblur="removeHighlight(this)">
+
+    </div>
+</body>
+
+</html>
